@@ -1,0 +1,26 @@
+# AgentScope Framework
+agentscope>=0.0.1
+
+# FastAPI and dependencies
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# HTTP Client
+httpx>=0.27.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Logging
+loguru>=0.7.0
+
+# MCP (still needed for tool server execution, but used differently)
+fastmcp>=2.0.0
+uv>=0.8.0
+
+# Utils
+python-dateutil>=2.8.2
+
+
